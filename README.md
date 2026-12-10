@@ -23,3 +23,11 @@ Campus Course Materials Hub is a cloud-based shared space designed to help unive
 * **Real-Time Updates:** Newly uploaded lectures or corrected sheets appear immediately for everyone without re-sending files.
 * **Centralized Organization:** Keeps all course resources structured in one reliable place for easier exam preparation.
 
+
+## Team Reflection
+Through this project, we learned how to use GitHub to organize tasks and collaborate on a shared project.
+We learned how to create repositories, branches, and commits.
+We also practised opening Pull Requests and reviewing each other's changes.
+The easiest step was creating the repository and writing the project description.
+The most challenging step was understanding how branches, Pull Requests, and merge conflicts work.
+Overall, this project improved our understanding of GitHub collaboration and version control.
